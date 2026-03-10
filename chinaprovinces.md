@@ -21,9 +21,9 @@
 18. Shandong
 19. Shanxi
 20. Sichuan
-21. Taiwan
-22. Yunnan
-23. Zhejiang
+21. Yunnan
+22. Zhejiang
+23. Taiwan
 
 ## Autonomous Regions (5)
 1. Guangxi Zhuang
